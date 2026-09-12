@@ -1,7 +1,8 @@
 ---
 title: "GPT from scratch"
 date: 2026-08-12
-summary: A decoder-only GPT built from first principles in PyTorch and trained on TinyStories — but this time the interesting part isn't the architecture, it's making it generate fast (KV caching, O(n) instead of O(n²)) and generate well (temperature, top-k, top-p, beam search).
+summary: A decoder-only GPT built from scratch in PyTorch and trained on TinyStories — including KV cache
+and beam search implementations
 tags: [NLP, GPT, PyTorch]
 ---
 
@@ -9,16 +10,14 @@ I've now implemented the Transformer architecture in three different ways. First
 [encoder–decoder](/#/posts/building-a-transformer-from-scratch) for
 translation. Then [BERT](/#/posts/bert-from-scratch), the encoder-only,
 bidirectional one. This project is the third : a **decoder-only GPT** — the causal, left-to-right architecture that
-every modern LLM descends from — built from first principles in
+every modern LLM descends from — built from scratch in
 PyTorch and trained on [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories).
 
-But I've written about attention and residual streams at length already, so
-this post spends its depth somewhere new. The architecture is not that *different*. 
-The new thing is **generation**:
+But I've written about attention before. The architecture is not that *different*. 
+The different thing is **generation**:
 how to make an autoregressive model produce text *fast* (KV caching, which
-turns quadratic generation into linear) and produce it *well* (a full sampling
-toolkit — temperature, top-k, top-p, beam search). Those are the parts that make a deployed LLM
-usable. Code is on [GitHub](https://github.com/sadra-etaei/mini-gpt); it
+turns quadratic generation into linear) and produce it *well* ( temperature, top-k, top-p, beam search)
+Code is on [GitHub](https://github.com/sadra-etaei/mini-gpt); it
 started as an [ARENA](https://arena.education/) exercise.
 
 ## The architecture, briefly

@@ -23,6 +23,14 @@ I mostly like building intelligence and more than that I like seeing how that in
 
 export const projects = [
   {
+    title: 'diff-vector',
+    description:
+      'taking apart the narrow-finetuning "diff vector" from the activation-difference lens — is it just a topic bias term? Topic turns out to be a real but minority, and near causally-inert, component',
+    url: 'https://github.com/sadra-etaei/diff-vector',
+    tags: ['Interpretability', 'LLMs'],
+    year: '2026',
+  },
+  {
     title: 'S-S finetuning',
     description:
       'a LoRA / rejection-sampling fine-tune of Qwen2.5-Math-1.5B on signals & systems problems, with a sympy-based verifier and a hard look at what actually moves an eval number',
