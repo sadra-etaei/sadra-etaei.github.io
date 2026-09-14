@@ -23,6 +23,14 @@ I mostly like building intelligence and more than that I like seeing how that in
 
 export const projects = [
   {
+    title: 'demand-forecasting',
+    description:
+      'a 2nd-place hackathon forecast of travel-search demand for 321 cities × 30 winter nights — a booking-curve / chain-ladder projection corrected by one global LightGBM, built on a leak-free 119-cutoff walk-forward backtest',
+    url: 'https://github.com/sadra-etaei/demand_forecasting',
+    tags: ['Forecasting', 'LightGBM'],
+    year: '2026',
+  },
+  {
     title: 'diff-vector',
     description:
       'taking apart the narrow-finetuning "diff vector" from the activation-difference lens — is it just a topic bias term? Topic turns out to be a real but minority, and near causally-inert, component',
