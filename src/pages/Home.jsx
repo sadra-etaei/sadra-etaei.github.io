@@ -15,6 +15,19 @@ export default function Home() {
           <span className="accent">.</span>
         </h1>
         <p className="hero-tagline">{site.tagline}</p>
+        {site.currentlyBuilding && (
+          <p className="hero-note">
+            <span className="hero-note-dot" aria-hidden="true" />
+            Currently building{' '}
+            <a
+              href={site.currentlyBuilding.url}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {site.currentlyBuilding.label}
+            </a>
+          </p>
+        )}
         <p className="hero-intro">{site.intro}</p>
         <p className="hero-contact">
           Find me on{' '}

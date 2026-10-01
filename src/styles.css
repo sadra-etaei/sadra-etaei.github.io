@@ -204,6 +204,41 @@ a:hover {
   letter-spacing: 0.01em;
 }
 
+.hero-note {
+  margin-top: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.hero-note a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero-note a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+}
+
+.hero-note-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+  animation: note-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes note-pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 var(--accent-soft); }
+  50% { opacity: 0.6; box-shadow: 0 0 0 4px transparent; }
+}
+
 .hero-intro {
   margin-top: 1.5rem;
   max-width: 36rem;
