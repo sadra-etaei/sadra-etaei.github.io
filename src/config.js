@@ -4,9 +4,9 @@
 export const site = {
   name: 'Sadra Etaei',
   // Short one-liner shown under your name on the home page.
-  tagline: 'AI researcher · founder of Amytis',
+  tagline: 'EE student  · founder of Amytis',
   // A couple of sentences about you, shown on the home page.
-  intro: 'I like math , nlp , RL and I`m also interested in mechanistic interpretability and AI safety ',
+  intro: 'I like nlp , RL and I`m also interested in mechanistic interpretability and AI safety ',
   // A short "currently" note shown in the hero (set to null to hide).
   currentlyBuilding: { label: 'Amytis', url: 'https://amytis.ai' },
   // Longer bio for the About section on the home page.
@@ -14,7 +14,7 @@ export const site = {
 
 I mostly like building intelligence and more than that I like seeing how that intelligence works.
 
-Recently, I founded Amytis (amytis.ai), an AI learning platform that turns any topic — or your own notes, slides and lecture recordings — into a personal course of short lessons, with answers grounded in your own material.`,
+Recently, I built Amytis (amytis.ai), a personal study agent that provides adaptive , personalized tutoring and helps students across all stages learn anything easier . `,
   // Place your resume at public/resume.pdf (or change the filename here).
   resumeFile: 'resume.pdf',
   email: 'etaeisadra@gmail.com',
@@ -29,7 +29,7 @@ export const projects = [
   {
     title: 'Amytis',
     description:
-      'an AI learning platform I founded in 2026 — give it a topic, or upload your notes, slides and lecture recordings, and it builds a personal course of short lessons with answers that cite their source',
+      'a personal study agent that provides adaptive , personalized tutoring and helps students across all stages learn anything easier .',
     url: 'https://amytis.ai',
     tags: ['AI', 'edtech'],
     year: '2026',
